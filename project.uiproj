@@ -1,0 +1,6 @@
+{
+  "Name": "LINQ_Sample",
+  "ProjectType": "Process",
+  "Description": "Blank Task",
+  "MainFile": "Main.xaml"
+}
